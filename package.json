@@ -1,0 +1,10 @@
+{
+  "name": "@memelord42/typed-env",
+  "version": "1.0.0",
+  "description": "Zero-dependency typed environment variable parser with validation",
+  "type": "module",
+  "main": "./index.mjs",
+  "repository": "github:memelord42/typed-env",
+  "keywords": ["env", "environment", "config", "typescript", "validation", "12factor"],
+  "license": "MIT"
+}
